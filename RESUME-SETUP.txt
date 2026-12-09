@@ -1,0 +1,13 @@
+RESUME SETUP
+
+The portfolio already includes Resume buttons in the top navigation and hero section.
+
+To enable downloading your resume:
+1. Copy your actual resume PDF into this folder.
+2. Name the file exactly: resume.pdf
+3. Open src/App.tsx.
+4. Find: const resumeUrl = ''
+5. Change it to: const resumeUrl = '/resume.pdf'
+6. Save and run npm run build.
+
+Do not enable the URL until the real PDF is in this public folder. This prevents visitors from receiving a broken or fake download.
